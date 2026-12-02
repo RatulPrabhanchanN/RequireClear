@@ -1,0 +1,10 @@
+export type PageKey =
+  | 'landing'
+  | 'analyze'
+  | 'overview'
+  | 'requirements'
+  | 'analysis'
+  | 'stories'
+  | 'traceability'
+  | 'analytics'
+  | 'new-requirement'

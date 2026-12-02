@@ -1,0 +1,9 @@
+node_modules
+backend/.venv
+backend/.env
+.env
+.git
+.gitignore
+dist
+*.db
+*.sqlite*
